@@ -194,3 +194,13 @@ I want to come back to this when I have more time. Planned next steps:
 - [ ] Turn the Galaxy workflow into a reproducible Snakemake or Nextflow pipeline
 - [ ] Write an English version of the report
 
+## References
+
+- Landrum MJ, et al. ClinVar: improvements to accessing data. *Nucleic Acids Res.* 2020;48(D1):D835-D844.
+- Amberger JS, et al. OMIM.org: Online Mendelian Inheritance in Man. *Nucleic Acids Res.* 2019;47(D1):D1038-D1043.
+- Bolger AM, Lohse M, Usadel B. Trimmomatic: a flexible trimmer for Illumina sequence data. *Bioinformatics.* 2014;30(15):2114-2120.
+- Li H. Aligning sequence reads, clone sequences and assembly contigs with BWA-MEM. *arXiv:1303.3997.* 2013.
+- Garrison E, Marth G. Haplotype-based variant detection from short-read sequencing. *arXiv:1207.3907.* 2012.
+- McLaren W, et al. The Ensembl Variant Effect Predictor. *Genome Biol.* 2016;17:122.
+- The Galaxy Community. The Galaxy platform for accessible, reproducible and collaborative biomedical analyses: 2022 update. *Nucleic Acids Res.* 2022;50(W1):W345-W351.
+

@@ -25,3 +25,24 @@ I picked **BRCA2** and the hereditary breast and ovarian cancer syndrome (OMIM 6
 
 > **A note on the sample.** The library name (`Fig3c_BRCA2_D946V_frameshift_D12_Rep3`) and the mix of alleles at codon 946 suggest this run comes from a genome-editing experiment in cultured cells, not from a patient. I inferred this from the data and could not check the original publication. Nothing here is a clinical interpretation, and none of it is meant for diagnosis.
 
+## Pipeline
+
+```mermaid
+flowchart LR
+    A["ENA run<br/>SRR19413474"] --> B["FastQC<br/>raw reads"]
+    B --> C["Trimmomatic<br/>adapters + quality"]
+    C --> D["FastQC<br/>trimmed reads"]
+    D --> E["BWA-MEM<br/>hg38"]
+    E --> F["FreeBayes<br/>VCF"]
+    F --> G["Filter<br/>QUAL ≥ 30, DP ≥ 10"]
+    G --> H["Ensembl VEP<br/>GRCh38"]
+    H --> I["ClinVar and ACMG<br/>interpretation"]
+
+    classDef data fill:#e8f1ff,stroke:#1f6feb,color:#0b2a5b;
+    classDef proc fill:#fff4e0,stroke:#e8a317,color:#5b3a00;
+    classDef out fill:#fde8f0,stroke:#b3205c,color:#5b0f2e;
+    class A data;
+    class B,C,D,E,F,G proc;
+    class H,I out;
+```
+

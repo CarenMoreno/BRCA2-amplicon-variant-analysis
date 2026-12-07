@@ -182,3 +182,15 @@ Everything up to the VCF ran on a public Galaxy server. I used the same genome b
 - Variant calls were not validated with a second caller or in a genome browser.
 - The interpretation relies on ClinVar and on ACMG criteria applied by hand, not on a full classification.
 
+## Roadmap
+
+I want to come back to this when I have more time. Planned next steps:
+
+- [ ] Use a broader public dataset, such as a multi-gene hereditary cancer panel (BRCA1, BRCA2, TP53, PALB2)
+- [ ] Add a second variant caller (bcftools or GATK) and compare the calls
+- [ ] Inspect the key variants in IGV and add screenshots
+- [ ] Quantify editing outcomes with a dedicated tool such as CRISPResso2
+- [ ] Apply ACMG/AMP criteria step by step, with the evidence for each one
+- [ ] Turn the Galaxy workflow into a reproducible Snakemake or Nextflow pipeline
+- [ ] Write an English version of the report
+

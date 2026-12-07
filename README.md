@@ -57,3 +57,20 @@ flowchart LR
 | Variant calling | 39 raw variants, 10 after filtering, 5 of them in BRCA2 |
 | Annotation | 10 variants, 7 genes, 6 already in dbSNP |
 
+## BRCA2 variants
+
+Annotations use the MANE Select transcript (NM_000059.4).
+
+| Variant | Consequence | Reads | ClinVar |
+| --- | --- | --- | --- |
+| c.2837A>T, p.Asp946Val (rs55972907) | Missense, exon 11 | 25,089 | Uncertain significance / conflicting |
+| c.2990T>A, p.Leu997Ter (rs397507649) | Stop gained, exon 11 | 35 | Pathogenic |
+| c.7209C>A and c.7210_7212delinsT (chr13:32355055) | Synonymous and frameshift, exon 14 | 29 | Not classified, weak support |
+| c.9003A>C (chr13:32379779) | Synonymous in MANE, splice acceptor in another transcript | 28 | Not classified |
+
+The most interesting one is **p.Asp946Val**, the variant the library is named after. It is a variant of uncertain significance in ClinVar, and VEP returned no SIFT or PolyPhen prediction for it, which fits the kind of variant that gets studied with functional editing assays.
+
+The stop-gained variant **p.Leu997Ter** is pathogenic in ClinVar, but I would not trust the call here. It sits at the very last base of the amplicon, where depth drops from thousands of reads to a few dozen, and FreeBayes called it homozygous from only 35 reads. It would need confirmation with another method.
+
+At codon 946 the reads are a mix of reference (about 30%), D946V (about 33%) and other alleles, including a synonymous change and small deletions. FreeBayes assumes a diploid germline sample, so its genotypes should not be read literally for this dataset.
+

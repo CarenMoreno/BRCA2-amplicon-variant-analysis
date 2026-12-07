@@ -144,3 +144,19 @@ The remaining screenshots are in [`docs/images`](docs/images).
 
 Everything up to the VCF ran on a public Galaxy server. I used the same genome build (hg38) in every step. The Ensembl VEP link given in the course points to GRCh37, so I used the GRCh38 one to keep coordinates consistent.
 
+## Reproduce it
+
+1. Download the two FASTQ files (see [`data/README.md`](data/README.md)) and upload them to Galaxy as `fastqsanger.gz`.
+2. Run FastQC, Trimmomatic, FastQC again and BWA-MEM with the parameters above.
+3. Download the BAM and add a sample name to the read group. FreeBayes fails without it:
+   ```bash
+   bash scripts/add_read_group.sh bwa_output.bam
+   ```
+4. Upload the corrected BAM to Galaxy and run FreeBayes.
+5. Filter the VCF and check the alignment numbers:
+   ```bash
+   python scripts/filter_vcf.py SRR19413474.freebayes.vcf SRR19413474.freebayes.filtered.vcf
+   bash scripts/alignment_stats.sh SRR19413474.hg38.bwa-mem.bam
+   ```
+6. Upload the filtered VCF to [Ensembl VEP](https://www.ensembl.org/Homo_sapiens/Tools/VEP) (GRCh38) and download the results as TXT.
+

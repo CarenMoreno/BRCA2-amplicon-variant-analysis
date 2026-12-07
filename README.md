@@ -204,3 +204,7 @@ I want to come back to this when I have more time. Planned next steps:
 - McLaren W, et al. The Ensembl Variant Effect Predictor. *Genome Biol.* 2016;17:122.
 - The Galaxy Community. The Galaxy platform for accessible, reproducible and collaborative biomedical analyses: 2022 update. *Nucleic Acids Res.* 2022;50(W1):W345-W351.
 
+## About
+
+I'm Caren Moreno, a biotechnologist (UNSE, Argentina) doing an MSc in Bioinformatics at UNIR. I'm interested in clinical genomics and oncology data. Feel free to open an issue or reach me on [LinkedIn](<[your-linkedin-url](https://www.linkedin.com/in/carenmoreno-biotech/)>).
+

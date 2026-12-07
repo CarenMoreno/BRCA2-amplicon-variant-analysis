@@ -160,3 +160,25 @@ Everything up to the VCF ran on a public Galaxy server. I used the same genome b
    ```
 6. Upload the filtered VCF to [Ensembl VEP](https://www.ensembl.org/Homo_sapiens/Tools/VEP) (GRCh38) and download the results as TXT.
 
+## Repository layout
+
+```
+.
+├── report/        Final course report (PDF, in Spanish)
+├── data/          How to get the public FASTQ files
+├── results/
+│   ├── qc/        FastQC reports and Trimmomatic log
+│   ├── alignment/ BAM and index
+│   ├── variants/  FreeBayes VCF and filtered VCF
+│   └── annotation/ VEP output
+├── scripts/       Small helper scripts
+└── docs/images/   Screenshots used in this README
+```
+
+## Limitations
+
+- The data covers a single amplicon of about 185 bp, a small part of BRCA2.
+- FreeBayes models a diploid germline sample, which does not fit a mix of edited alleles.
+- Variant calls were not validated with a second caller or in a genome browser.
+- The interpretation relies on ClinVar and on ACMG criteria applied by hand, not on a full classification.
+

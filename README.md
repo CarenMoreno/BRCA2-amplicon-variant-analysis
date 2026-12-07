@@ -46,3 +46,14 @@ flowchart LR
     class H,I out;
 ```
 
+## Results at a glance
+
+| Step | Result |
+| --- | --- |
+| Input | 34,841 read pairs, Illumina MiSeq, 151 bp |
+| Trimming | 32,718 pairs kept (93.9%), 2.8% dropped |
+| Alignment | 99.7% of reads aligned, 80.3% as proper pairs |
+| Coverage | 98.9% of reads on chr13, one ~185 bp amplicon (chr13:32337161-32337345) at more than 47,000x |
+| Variant calling | 39 raw variants, 10 after filtering, 5 of them in BRCA2 |
+| Annotation | 10 variants, 7 genes, 6 already in dbSNP |
+

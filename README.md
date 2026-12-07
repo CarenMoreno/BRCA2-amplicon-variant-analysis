@@ -131,3 +131,16 @@ At codon 946 the reads are a mix of reference (about 30%), D946V (about 33%) and
 
 The remaining screenshots are in [`docs/images`](docs/images).
 
+## Tools and parameters
+
+| Step | Tool (version) | Parameters |
+| --- | --- | --- |
+| Quality control | FastQC 0.12.1 | Defaults |
+| Trimming | Trimmomatic 0.42 (paired-end) | `ILLUMINACLIP:TruSeq3-SE.fa:2:30:10:8:false`, `SLIDINGWINDOW:4:20`, `MINLEN:50` |
+| Alignment | BWA-MEM 0.7.19 | Reference hg38 (canonical chromosomes only) |
+| Variant calling | FreeBayes 1.3.10 | Simple diploid calling, no region limit |
+| Filtering | `scripts/filter_vcf.py` | QUAL ≥ 30, DP ≥ 10, genotype not 0/0 |
+| Annotation | Ensembl VEP, release 116 | GRCh38.p14, Ensembl/GENCODE transcripts, gnomAD, SIFT, PolyPhen, MANE |
+
+Everything up to the VCF ran on a public Galaxy server. I used the same genome build (hg38) in every step. The Ensembl VEP link given in the course points to GRCh37, so I used the GRCh38 one to keep coordinates consistent.
+

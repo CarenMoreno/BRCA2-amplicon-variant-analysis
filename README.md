@@ -17,3 +17,11 @@ From raw FASTQ to annotated variants: QC, trimming, alignment, variant calling a
 
 ---
 
+## What this is
+
+This repository holds a small variant-analysis project I did for the course *Bases de Datos y Recursos Bioinformáticos* (MSc in Bioinformatics, UNIR). The goal was to follow a clinical genomics workflow from start to finish: look up a hereditary cancer gene in phenotype databases, find public sequencing data, check and clean the reads, align them, call variants and annotate them.
+
+I picked **BRCA2** and the hereditary breast and ovarian cancer syndrome (OMIM 612555, BROVCA2). The data is a public targeted-sequencing run of a BRCA2 amplicon. It is a learning project, so the analysis is deliberately simple. I plan to extend it (see the [roadmap](#roadmap)).
+
+> **A note on the sample.** The library name (`Fig3c_BRCA2_D946V_frameshift_D12_Rep3`) and the mix of alleles at codon 946 suggest this run comes from a genome-editing experiment in cultured cells, not from a patient. I inferred this from the data and could not check the original publication. Nothing here is a clinical interpretation, and none of it is meant for diagnosis.
+

@@ -74,3 +74,60 @@ The stop-gained variant **p.Leu997Ter** is pathogenic in ClinVar, but I would no
 
 At codon 946 the reads are a mix of reference (about 30%), D946V (about 33%) and other alleles, including a synonymous change and small deletions. FreeBayes assumes a diploid germline sample, so its genotypes should not be read literally for this dataset.
 
+## Screenshots
+
+<details open>
+<summary>Phenotype databases</summary>
+<br>
+<table>
+  <tr>
+    <td><img src="docs/images/01_omim_search.png" alt="OMIM search"></td>
+    <td><img src="docs/images/02_clinvar_classification.png" alt="ClinVar classification"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>OMIM: BRCA2 (600185) and BROVCA2 (612555)</sub></td>
+    <td align="center"><sub>ClinVar: classifications for BRCA2</sub></td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary>Quality control before and after trimming</summary>
+<br>
+<table>
+  <tr>
+    <td><img src="docs/images/05_fastqc_R2_raw_quality.png" alt="R2 quality before trimming"></td>
+    <td><img src="docs/images/07_fastqc_R2_trimmed_quality.png" alt="R2 quality after trimming"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>R2 per-base quality, raw</sub></td>
+    <td align="center"><sub>R2 per-base quality, trimmed</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/04_fastqc_R1_raw_quality.png" alt="R1 quality before trimming"></td>
+    <td><img src="docs/images/08_fastqc_R1_trimmed_adapters.png" alt="R1 adapter content after trimming"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>R1 per-base quality, raw</sub></td>
+    <td align="center"><sub>R1 adapter content after trimming (none left)</sub></td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary>Variant annotation with Ensembl VEP</summary>
+<br>
+<table>
+  <tr>
+    <td><img src="docs/images/10_vep_summary.png" alt="VEP summary"></td>
+    <td><img src="docs/images/11_vep_results_table.png" alt="VEP results table"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>VEP summary statistics and consequence types</sub></td>
+    <td align="center"><sub>VEP results for the BRCA2 variants</sub></td>
+  </tr>
+</table>
+</details>
+
+The remaining screenshots are in [`docs/images`](docs/images).
+

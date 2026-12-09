@@ -116,7 +116,7 @@ At codon 946 the reads are a mix of reference (about 30%), D946V (about 33%) and
 <br>
 <table>
   <tr>
-    <td><img src="docs/images/10_vep_summary.png" alt="VEP summary"></td>
+    <td><img src="docs/images/10_vep_summary (1).png" alt="VEP summary"></td>
     <td><img src="docs/images/11_vep_results_table.png" alt="VEP results table"></td>
   </tr>
   <tr>

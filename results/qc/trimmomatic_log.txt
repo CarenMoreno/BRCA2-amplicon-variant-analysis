@@ -1,0 +1,8 @@
+TrimmomaticPE: Started with arguments:
+ -threads 3 fastq_r1.fastqsanger.gz fastq_r2.fastqsanger.gz fastq_out_r1_paired.fastqsanger.gz fastq_out_r1_unpaired.fastqsanger.gz fastq_out_r2_paired.fastqsanger.gz fastq_out_r2_unpaired.fastqsanger.gz ILLUMINACLIP:/usr/local/share/trimmomatic-0.42-0/adapters/TruSeq3-SE.fa:2:30:10:8:false SLIDINGWINDOW:4:20 MINLEN:50 -phred33
+ILLUMINACLIP: Using adapter file from user-specified absolute path: /usr/local/share/trimmomatic-0.42-0/adapters/TruSeq3-SE.fa
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTA'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC'
+ILLUMINACLIP: Using 0 prefix pairs, 2 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 34841 Both Surviving: 32718 (93.91%) Forward Only Surviving: 856 (2.46%) Reverse Only Surviving: 297 (0.85%) Dropped: 970 (2.78%)
+TrimmomaticPE: Completed successfully

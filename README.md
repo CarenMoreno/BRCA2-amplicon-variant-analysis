@@ -203,7 +203,7 @@ I want to come back to this when I have more time. Planned next steps:
 
 ## About
 
-I'm Caren Moreno, a biotechnologist (UNSE, Argentina) doing an MSc in Bioinformatics at UNIR. I'm interested in clinical genomics and oncology data. Feel free to open an issue or reach me on [LinkedIn]((https://www.linkedin.com/in/carenmoreno-biotech/)).
+I'm Caren Moreno, a biotechnologist (UNSE, Argentina) doing an MSc in Bioinformatics at UNIR. I'm interested in clinical genomics and oncology data. Feel free to open an issue or reach me on [LinkedIn](https://www.linkedin.com/in/carenmoreno-biotech/)).
 
 ## License
 

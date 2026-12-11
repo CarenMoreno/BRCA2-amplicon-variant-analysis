@@ -199,7 +199,7 @@ brca2-amplicon-variant-analysis/
 │   ├── variants/  FreeBayes VCF and filtered VCF
 │   └── annotation/ VEP output
 ├── scripts/       Small helper scripts
-└── docs/images/   Screenshots used in this README
+└── docs/images/   
 ```
 
 ## Limitations

@@ -160,6 +160,36 @@ Everything up to the VCF ran on a public Galaxy server. I used the same genome b
 ## Repository layout
 
 ```
+brca2-amplicon-variant-analysis/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── report/
+│   └── Actividad2_Analisis_clinico_genomico_BRCA2.pdf
+├── data/
+│   └── README.md
+├── results/
+│   ├── qc/
+│   │   ├── fastqc_R1_raw.html
+│   │   ├── fastqc_R2_raw.html
+│   │   ├── fastqc_R1_trimmed.html
+│   │   ├── fastqc_R2_trimmed.html
+│   │   └── trimmomatic_log.txt
+│   ├── alignment/
+│   │   ├── SRR19413474.hg38.bwa-mem.bam
+│   │   └── SRR19413474.hg38.bwa-mem.bam.bai
+│   ├── variants/
+│   │   ├── SRR19413474.freebayes.vcf
+│   │   └── SRR19413474.freebayes.filtered.vcf
+│   └── annotation/
+│       └── SRR19413474.vep.txt
+├── scripts/
+│   ├── add_read_group.sh
+│   ├── alignment_stats.sh
+│   └── filter_vcf.py
+└── docs/
+    └── images/   (11 capturas, ver tabla abajo)
+
 .
 ├── report/        Final course report (PDF, in Spanish)
 ├── data/          How to get the public FASTQ files

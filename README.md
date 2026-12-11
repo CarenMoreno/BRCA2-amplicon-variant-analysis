@@ -198,7 +198,7 @@ brca2-amplicon-variant-analysis/
 │   ├── alignment/ BAM and index
 │   ├── variants/  FreeBayes VCF and filtered VCF
 │   └── annotation/ VEP output
-├── scripts/      scripts
+├── scripts/      
 └── docs/images/   
 ```
 

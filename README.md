@@ -196,7 +196,7 @@ brca2-amplicon-variant-analysis/
 ├── results/
 │   ├── qc/        FastQC reports and Trimmomatic log
 │   ├── alignment/ BAM and index
-│   ├── variants/  FreeBayes VCF and filtered VCF
+│   ├── variants/  FreeBayes VCF
 │   └── annotation/ 
 ├── scripts/      
 └── docs/images/   

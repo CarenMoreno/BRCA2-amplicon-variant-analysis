@@ -188,7 +188,7 @@ brca2-amplicon-variant-analysis/
 │   ├── alignment_stats.sh
 │   └── filter_vcf.py
 └── docs/
-    └── images/   (11 capturas, ver tabla abajo)
+    └── images/   ()
 
 .
 ├── report/        Final course report (PDF, in Spanish)

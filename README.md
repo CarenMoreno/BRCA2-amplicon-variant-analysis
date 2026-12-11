@@ -194,7 +194,7 @@ brca2-amplicon-variant-analysis/
 ├── report/        
 ├── data/          How to get the public FASTQ files
 ├── results/
-│   ├── qc/        FastQC reports and
+│   ├── qc/        FastQC 
 │   ├── alignment/ BAM and index
 │   ├── variants/  
 │   └── annotation/ 

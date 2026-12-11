@@ -191,7 +191,7 @@ brca2-amplicon-variant-analysis/
     └── images/   
 
 .
-├── report/        Final course report (PDF, in Spanish)
+├── report/        
 ├── data/          How to get the public FASTQ files
 ├── results/
 │   ├── qc/        FastQC reports and Trimmomatic log

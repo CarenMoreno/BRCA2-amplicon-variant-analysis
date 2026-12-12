@@ -192,7 +192,7 @@ brca2-amplicon-variant-analysis/
 
 .
 ├── report/        
-├── data/          How to get the public FASTQ files
+├── data/          How to get the public FASTQ
 ├── results/
 │   ├── qc/         
 │   ├── alignment/ 

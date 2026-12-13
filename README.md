@@ -192,7 +192,7 @@ brca2-amplicon-variant-analysis/
 
 .
 ├── report/        
-├── data/          How to get the publi
+├── data/          How to get
 ├── results/
 │   ├── qc/         
 │   ├── alignment/ 
